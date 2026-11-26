@@ -12,13 +12,13 @@ Las consultas SQL están en la carpeta `sql`, una para BigQuery (`eph_bigquery.s
 - Relacionar el nivel educativo de quien encabeza el hogar con el ingreso de la familia, cruzando las bases de personas y hogares.
 
 ## Hallazgos
-La desocupación entre los 18 y los 29 años es de 15,3%, contra 6,3% entre los 30 y los 44, 5,3% entre los 45 y los 64 y 3,6% de los 65 en adelante.
+La desocupación es de 15,3% entre los 18 y los 29 años. Baja a 6,3% entre los 30 y los 44, a 5,3% entre los 45 y los 64 y a 3,6% desde los 65.
 
-Quienes terminaron estudios superiores ganan 2,8 veces lo que ganan quienes no terminaron la primaria.
+Quienes terminaron estudios superiores ganan 2,8 veces el ingreso de quienes no terminaron la primaria.
 
-El porcentaje de asalariados sin descuento jubilatorio va de 22,1% en Patagonia a 46,5% en Cuyo. Según el nivel educativo, baja de 70,8% entre quienes tienen primaria incompleta a 17,4% entre quienes completaron el nivel superior.
+Entre los asalariados, la proporción sin descuento jubilatorio va de 22,1% en Patagonia a 46,5% en Cuyo. Por nivel educativo, pasa de 70,8% con primaria incompleta a 17,4% con nivel superior completo.
 
-En los hogares donde el jefe o la jefa completó estudios superiores, el ingreso per cápita familiar es 2,9 veces el de los hogares donde no terminó la primaria.
+En los hogares cuyo jefe o jefa completó estudios superiores, el ingreso per cápita familiar es 2,9 veces el de los hogares cuyo jefe o jefa no terminó la primaria.
 
 ![Desocupación por edad](img/02_desocupacion_edad.png)
 ![Ingreso por nivel educativo](img/03_ingreso_educacion.png)
