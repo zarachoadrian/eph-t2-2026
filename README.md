@@ -1,22 +1,22 @@
 # EPH INDEC, 2.º trimestre 2026
 
-Proyecto de práctica con los microdatos de la Encuesta Permanente de Hogares del INDEC. Resolví cada análisis dos veces, en SQL y en Python (pandas), y el notebook compara los resultados para confirmar que coinciden.
+Hice este proyecto con los microdatos de la Encuesta Permanente de Hogares. Cada cálculo lo resolví en SQL y en Python, y comparé los resultados para ver que den lo mismo.
 
-Las consultas SQL están en dos versiones, una para BigQuery y otra para SQLite, que es la que corre dentro del notebook.
+Las consultas SQL están en la carpeta `sql`, una para BigQuery (`eph_bigquery.sql`) y otra para SQLite (`eph_consultas.sql`). El análisis en Python está en `notebooks/eph_analisis.ipynb`, ya ejecutado, así que se puede ver directo en GitHub sin correr nada.
 
-## Qué quise ver
-- Cómo se comparan la actividad, el empleo y la desocupación entre regiones.
-- Cómo cambia la desocupación según la edad, en mayores de 18 años.
-- Cuánto cambia el ingreso con el nivel educativo.
-- Dónde hay más asalariados sin descuento jubilatorio.
-- Cómo se relaciona el nivel educativo de quien encabeza el hogar con el ingreso de la familia, cruzando las bases de personas y hogares.
+## Objetivos
+- Comparar la actividad, el empleo y la desocupación entre regiones.
+- Ver cómo cambia la desocupación según la edad, en mayores de 18 años.
+- Medir cuánto cambia el ingreso con el nivel educativo.
+- Identificar dónde hay más asalariados sin descuento jubilatorio.
+- Relacionar el nivel educativo de quien encabeza el hogar con el ingreso de la familia, cruzando las bases de personas y hogares.
 
-## Lo que encontré
+## Hallazgos
 La desocupación entre los 18 y los 29 años es de 15,3%, contra 6,3% entre los 30 y los 44, 5,3% entre los 45 y los 64 y 3,6% de los 65 en adelante.
 
 Quienes terminaron estudios superiores ganan 2,8 veces lo que ganan quienes no terminaron la primaria.
 
-El porcentaje de asalariados sin descuento jubilatorio va de 22,1% en Patagonia a 46,5% en Cuyo, y de 70,8% en primaria incompleta a 17,4% en superior completa.
+El porcentaje de asalariados sin descuento jubilatorio va de 22,1% en Patagonia a 46,5% en Cuyo. Según el nivel educativo, baja de 70,8% entre quienes tienen primaria incompleta a 17,4% entre quienes completaron el nivel superior.
 
 En los hogares donde el jefe o la jefa completó estudios superiores, el ingreso per cápita familiar es 2,9 veces el de los hogares donde no terminó la primaria.
 
@@ -30,7 +30,6 @@ sql/eph_bigquery.sql         consultas para BigQuery
 sql/eph_consultas.sql        las mismas consultas para SQLite
 notebooks/eph_analisis.ipynb análisis completo con resultados
 img/                         gráficos
-data/                        acá van las bases de INDEC (no se suben al repo)
 ```
 
 ## Para correrlo
