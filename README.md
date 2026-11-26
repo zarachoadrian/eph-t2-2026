@@ -1,4 +1,4 @@
-# EPH INDEC, 2.º trimestre 2026
+# EPH INDEC, 2do trimestre 2026
 
 Hice este proyecto con los microdatos de la Encuesta Permanente de Hogares. Cada cálculo lo resolví en SQL y en Python, y comparé los resultados para ver que den lo mismo.
 
