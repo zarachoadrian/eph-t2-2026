@@ -1,4 +1,7 @@
-Poné acá los dos archivos de INDEC (no se suben a GitHub):
-  usu_individual_T226.xlsx
-  usu_hogar_T226.xlsx
-Descarga: https://www.indec.gob.ar/indec/web/Institucional-Indec-BasesDeDatos (EPH, bases de microdatos de usuarios, 2.º trimestre 2026)
+En esta carpeta van las dos bases de la EPH del INDEC, que no subí al repo.
+
+usu_individual_T226.xlsx
+usu_hogar_T226.xlsx
+
+Se bajan de la web del INDEC, en la sección de bases de microdatos de usuarios, segundo trimestre de 2026.
+https://www.indec.gob.ar/indec/web/Institucional-Indec-BasesDeDatos
