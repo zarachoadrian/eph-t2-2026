@@ -1,0 +1,4 @@
+Poné acá los dos archivos de INDEC (no se suben a GitHub):
+  usu_individual_T226.xlsx
+  usu_hogar_T226.xlsx
+Descarga: https://www.indec.gob.ar/indec/web/Institucional-Indec-BasesDeDatos (EPH, bases de microdatos de usuarios, 2.º trimestre 2026)
