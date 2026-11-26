@@ -12,7 +12,7 @@ Las consultas SQL están en la carpeta `sql`, una para BigQuery (`eph_bigquery.s
 - Relacionar el nivel educativo de quien encabeza el hogar con el ingreso de la familia, cruzando las bases de personas y hogares.
 
 ## Hallazgos
-La desocupación es de 15,3% entre los 18 y los 29 años. Baja a 6,3% entre los 30 y los 44, a 5,3% entre los 45 y los 64 y a 3,6% desde los 65.
+La desocupación es de 15,3% entre los 18 y los 29 años. Baja a 6,3% entre los 30 y los 44, luego a 5,3% entre los 45 y los 64 y, finalmente, a 3,6% desde los 65.
 
 Quienes terminaron estudios superiores ganan 2,8 veces el ingreso de quienes no terminaron la primaria.
 
